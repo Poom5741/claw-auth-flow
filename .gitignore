@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+.env
+.env.local
+
+# PocketBase
+pocketbase_0.36.4_darwin_arm64/
+pocketbase/pocketbase
+pocketbase/pb_data/
